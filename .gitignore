@@ -1,0 +1,7 @@
+.agentmesh/
+__pycache__/
+*.pyc
+node_modules/
+.venv-agent/
+
+/bin/agy
